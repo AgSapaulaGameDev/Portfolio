@@ -16,7 +16,8 @@
       (feat && g.built && g.built.length ? '<ul class="built">' + g.built.map((b) => '<li>' + esc(b) + '</li>').join('') + '</ul>' : '') +
       '<span class="role">' + esc(g.role) + '</span>' +
       '<div class="actions"><a class="btn btn-primary btn-sm" href="' + page + '">View project</a>' +
-      (g.video ? '<a class="btn btn-ghost btn-sm" href="' + page + '#cutscene">▶ Watch</a>' : '') + '</div></div></article>';
+      (g.video ? '<a class="btn btn-ghost btn-sm" href="' + page + '#cutscene">▶ Watch</a>' : '') +
+      (g.playUrl ? '<a class="btn btn-ghost btn-sm" href="' + esc(g.playUrl) + '" target="_blank" rel="noopener">Play Game</a>' : '') + '</div></div></article>';
   }).join('');
 
   /* 3D art + animations (each opens on the bonus page) */

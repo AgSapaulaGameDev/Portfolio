@@ -34,7 +34,7 @@ window.GAMES = [
       "Wave director with boss fights every 5th wave",
       "Online leaderboard (Supabase) with offline fallback"
     ],
-    "cover": "Photos/TypeBounds/TB1.png",
+    "cover": "Photos/TypeBounds/TBLogo.png",
     "tags": [
       "JavaScript",
       "HTML5 Canvas",
@@ -84,7 +84,7 @@ window.GAMES = [
     ],
     "stats": [],
     "challenge": null,
-    "playUrl": ""
+    "playUrl": "https://typebounds.vercel.app/"
   },
   {
     "slug": "minatamis",
