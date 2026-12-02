@@ -38,10 +38,13 @@
   /* Video: poster first, real Drive player loads on click (keeps the page fast) */
   const vb = $('#videoBox');
   if (g.video) {
-    vb.innerHTML = '<button type="button" class="video-poster" style="background-image:url(&quot;' + esc(g.cover) + '&quot;)" aria-label="Play ' + esc(g.title) + ' gameplay video"><svg width="72" height="72" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1F6FEB" stroke="#fff" stroke-width="1.2"/><polygon points="10,8 16,12 10,16" fill="#fff"/></svg><span class="px" style="font-size:10px">PLAY CUTSCENE</span></button>';
+    vb.innerHTML = '<button type="button" class="video-poster" style="background-image:url(&quot;' + esc(g.poster || g.cover) + '&quot;)" aria-label="Play ' + esc(g.title) + ' gameplay video"><svg width="72" height="72" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1F6FEB" stroke="#fff" stroke-width="1.2"/><polygon points="10,8 16,12 10,16" fill="#fff"/></svg><span class="px" style="font-size:10px">PLAY CUTSCENE</span></button>';
     vb.querySelector('button').addEventListener('click', () => {
       Sound.blip('coin');
-      vb.innerHTML = '<iframe src="' + window.AG.driveEmbed(g.video) + '" title="' + esc(g.title) + ' gameplay video" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+      // a path to an .mp4 in the repo plays in a native player; anything else is a Google Drive file id
+      vb.innerHTML = /\.mp4$/i.test(g.video)
+        ? '<video src="' + esc(g.video) + '" title="' + esc(g.title) + ' gameplay video" controls autoplay playsinline></video>'
+        : '<iframe src="' + window.AG.driveEmbed(g.video) + '" title="' + esc(g.title) + ' gameplay video" allow="autoplay; fullscreen" allowfullscreen></iframe>';
     });
   } else {
     vb.innerHTML = '<div class="video-poster" style="cursor:default;background-image:url(&quot;' + esc(g.cover) + '&quot;)"><span class="px" style="font-size:10px">VIDEO COMING SOON</span></div>';
