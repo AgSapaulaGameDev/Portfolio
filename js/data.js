@@ -125,7 +125,7 @@ window.GAMES = [
       "Photos/Minatamis/M8.jpg",
       "Photos/Minatamis/M9.jpg"
     ],
-    "video": "16shUrsRO9GCC2So1PiTnQIcWvtAeX_ZX",
+    "video": "Photos/Minatamis/MinaTamis_Gameplay.mp4",
     "code": [],
     "stats": [] /* e.g. [{ "value": "96.5%", "label": "Final RTP" }] */,
     "challenge": null /* e.g. { "problem": "...", "strategy": "...", "lesson": "..." } */,
@@ -167,7 +167,7 @@ window.GAMES = [
       "Photos/Tusok-Tusok/Tusok9.png",
       "Photos/Tusok-Tusok/Tusok10.png"
     ],
-    "video": "1OUx6uEUlgSv9ZW9gHh36zDy1_Jc92suJ",
+    "video": "Photos/Tusok-Tusok/TusokTusok_Gameplay.mp4",
     "code": [
       {
         "file": "GameManager.cs",
@@ -230,7 +230,7 @@ window.GAMES = [
       "Photos/Lucid%20Dreams/LD8.jpg",
       "Photos/Lucid%20Dreams/LD9.jpg"
     ],
-    "video": "1kv063gbKzSJPvY0CWHXFyyK4QKNBzn87",
+    "video": "Photos/Lucid Dreams/LucidDreams_Gameplay.mp4",
     "code": [
       {
         "file": "DreamController.cs",
@@ -278,7 +278,7 @@ window.GAMES = [
       "Photos/Tidal%20Wins/TW4.jpg",
       "Photos/Tidal%20Wins/TW5.jpg"
     ],
-    "video": "13m7U7xmNIp-weRFKHTUcbEN8m5mvcYG_",
+    "video": "Photos/Tidal Wins/TidalWins_Gameplay.mp4",
     "code": [],
     "stats": [] /* e.g. [{ "value": "96.5%", "label": "Final RTP" }] */,
     "challenge": null /* e.g. { "problem": "...", "strategy": "...", "lesson": "..." } */,
@@ -324,7 +324,7 @@ window.GAMES = [
       "Photos/Agent%20Snow/AS12.jpg",
       "Photos/Agent%20Snow/AS13.jpg"
     ],
-    "video": "1x09YcBf93kI7i_ClkoJMKIxbcUKMwRzt",
+    "video": "Photos/Agent Snow/AgentSnow_Gameplay.mp4",
     "code": [
       {
         "file": "PlayerMotor.cs",
@@ -438,7 +438,7 @@ window.GAMES = [
       "Photos/Pixel%20Z/PZ13.jpg",
       "Photos/Pixel%20Z/PZ14.jpg"
     ],
-    "video": "1EyNT7vtar1VHJm5wV0ESRMCBf1kkAvFp",
+    "video": "Photos/Pixel Z/PixelZ_Gameplay.mp4",
     "code": [
       {
         "file": "PlayerMovement.cs",
@@ -507,7 +507,7 @@ window.GAMES = [
       "Photos/Space%20Shooter/SC4.jpg",
       "Photos/Space%20Shooter/SC5.jpg"
     ],
-    "video": "1OYMA6OVAEcyxVo2HKiDgOlDomQONDaPu",
+    "video": "Photos/Space Shooter/SpaceShooter_Gameplay.mp4",
     "code": [
       {
         "file": "Game1.cs",
@@ -590,7 +590,7 @@ window.GAMES = [
       "Photos/Card%20Game/MG4.jpg",
       "Photos/Card%20Game/MG5.jpg"
     ],
-    "video": "1dkgv5AIgh5xst3APH1VeCloFIrYqYScV",
+    "video": "Photos/Card Game/CardMatching_Gameplay.mp4",
     "code": [
       {
         "file": "Form1.cs",
