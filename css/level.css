@@ -37,6 +37,8 @@
 .lv .btn-px:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #000; }
 .lv .btn-px-primary { color: #fff; background: var(--blue); border-color: #79B8FF; }
 .lv .btn-px-primary:hover { color: #fff; background: #2F7DF0; border-color: #fff; }
+.lv .btn-px-red { color: #fff; background: #DA3633; border-color: #FF7B72; }
+.lv .btn-px-red:hover { color: #fff; background: #E5484D; border-color: #fff; }
 .lv .lv-hero-art { flex: 0 1 460px; padding-bottom: 0; }
 .lv .cover-frame { border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 30px 70px rgba(0, 0, 0, .6), 0 0 0 1px rgba(88, 166, 255, .06); }
 .lv-corner { position: absolute; width: 14px; height: 14px; border: 3px solid var(--blue-2); z-index: 1; }

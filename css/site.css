@@ -100,6 +100,8 @@ a { color: var(--blue-2); }
 .btn-primary:hover { background: #2F7DF0; }
 .btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
 .btn-ghost:hover { border-color: var(--muted); }
+.btn-red { background: #DA3633; color: #fff; border-color: #FF7B72; }
+.btn-red:hover { background: #E5484D; color: #fff; border-color: #fff; }
 .btn-sm { padding: 9px 13px; font-size: 13px; }
 .chip { display: inline-block; padding: 5px 10px; border: 1px solid var(--border); background: var(--surface-2); color: var(--body); font-size: 12px; border-radius: 999px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
