@@ -16,7 +16,7 @@
       (feat && g.built && g.built.length ? '<ul class="built">' + g.built.map((b) => '<li>' + esc(b) + '</li>').join('') + '</ul>' : '') +
       '<span class="role">' + esc(g.role) + '</span>' +
       '<div class="actions"><a class="btn btn-primary btn-sm" href="' + page + '">View project</a>' +
-      (g.video ? '<a class="btn btn-ghost btn-sm" href="' + page + '#cutscene">▶ Watch</a>' : '') +
+      (g.video ? '<a class="btn btn-watch btn-sm" href="' + page + '#cutscene"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor" opacity=".18"/><polygon points="10,7.5 16.5,12 10,16.5" fill="currentColor"/></svg>Watch</a>' : '') +
       (g.playUrl ? '<a class="btn btn-red btn-sm" href="' + esc(g.playUrl) + '" target="_blank" rel="noopener">Play Game</a>' : '') + '</div></div></article>';
   }).join('');
 
