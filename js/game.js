@@ -663,7 +663,7 @@ class Component extends DCLogic {
 
     // ---- World map ----
     const games = [
-      { title: 'Tidal Wins', kind: 'SLOT · UNITY · C#', role: 'Lead Developer', blurb: 'Ocean-themed slot game with a paytable balanced through RTP computations.', built: ['Reel spin and staggered stop system', 'Payline win evaluation', 'RTP-balanced symbol weights'] },
+      { title: 'Tidal Wins', kind: 'SLOT · UNITY · C#', role: 'Solo Game Developer', blurb: 'Ocean-themed slot game with a paytable balanced through RTP computations.', built: ['Reel spin and staggered stop system', 'Payline win evaluation', 'RTP-balanced symbol weights'] },
       { title: 'MinaTamis', kind: 'SIMULATION · UNITY', role: 'PM · Game Designer · Lead Dev', blurb: 'A 3D Filipino dessert vendor simulator.', built: ['Dessert preparation workflows', 'Customer interaction system', 'UI/UX and store customization'] },
       { title: 'Agent Snow', kind: 'STEALTH · UNITY', role: 'Game Designer & Developer', blurb: 'Tactical stealth-action shooter in a high-security facility.', built: ['NavMesh patrol AI with sight cones', 'Weapon, ammo and reload system', 'Freeze and poison status effects'] },
       { title: 'Pixel Z', kind: '2D PLATFORMER · UNITY', role: 'Lead Developer', blurb: 'Retro-inspired platformer with tight, modern movement.', built: ['Double jump and wall-jump controller', 'Collectible-driven progression', 'Pixel art assets'] },

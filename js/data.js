@@ -247,7 +247,7 @@ window.GAMES = [
     "slug": "tidal-wins",
     "title": "Tidal Wins",
     "kind": "SLOT · UNITY · C#",
-    "role": "Lead Developer",
+    "role": "Solo Game Developer",
     "blurb": "Ocean-themed slot game with a paytable balanced through RTP computations.",
     "built": [
       "Reel spin and staggered stop system",
@@ -262,7 +262,7 @@ window.GAMES = [
       "RTP Computations"
     ],
     "description": "Tidal Wins is a slot game developed in Unity with C#. It combines satisfying reel animations and win feedback with a mathematically balanced payout model, where symbol weights, paylines and payouts were tuned through RTP (Return to Player) computations to hit a target return and volatility.",
-    "contribution": "Lead Developer – Implemented the reel spin and stop logic, payline and win evaluation, and payout system in Unity/C#. Ran RTP computations to balance symbol weights and paytables, and built the UI and win presentation.",
+    "contribution": "Solo Game Developer – Implemented the reel spin and stop logic, payline and win evaluation, and payout system in Unity/C#. Ran RTP computations to balance symbol weights and paytables, and built the UI and win presentation.",
     "features": [
       "Smooth reel spin and stop animations",
       "Payline-based win evaluation system",
