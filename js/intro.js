@@ -374,7 +374,7 @@ class Component extends DCLogic {
   pixelate() {
     if (typeof document === 'undefined') return;
     const W = window.innerWidth || 1440;
-    const H = W <= 760 ? (this.stageH || Math.max(480, window.innerHeight || 800)) : Math.min(920, Math.max(640, window.innerHeight || 900));
+    const H = W <= 760 ? (this.stageH || Math.max(480, window.innerHeight || 800)) : Math.max(640, window.innerHeight || 900);
     const PX = W < 700 ? 3 : 4;
     const lw = Math.max(80, Math.round((W * 1.1) / PX)), lh = Math.max(60, Math.round((H * 1.1) / PX));
     const key = lw + 'x' + lh;
@@ -525,7 +525,7 @@ class Component extends DCLogic {
     const cartBob = 'position: relative; width: 100%; height: 100%; will-change: transform; ' + (p < CLIMB_B ? 'animation: hover3d 4s ease-in-out infinite;' : '');
     const cartGlow = 'position: absolute; left: -35%; right: -35%; top: -22%; bottom: -22%; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, rgba(255, 214, 170, 0.8), rgba(255, 214, 170, 0.32) 50%, rgba(255, 214, 170, 0) 100%); will-change: transform, opacity; opacity: ' + (0.7 + swirl * 0.3).toFixed(3) + '; transform: scale(' + (0.8 + swirl * 0.55).toFixed(4) + ');';
     const PW = VW;
-    const PH = isM ? MH : Math.min(920, Math.max(640, (typeof window !== 'undefined' && window.innerHeight) || 900));
+    const PH = isM ? MH : Math.max(640, (typeof window !== 'undefined' && window.innerHeight) || 900);
     this.drawVortex(suck);
     const tilt = 1 - ins;
     let cartSpin;
@@ -559,7 +559,7 @@ class Component extends DCLogic {
     const wordT = clamp((loadT - 0.45) / 0.15, 0, 1), sweepT = clamp((loadT - 0.6) / 0.2, 0, 1);
     const swT = seg(SW_A, SW_B);
     const sideOpen = clamp((zoomT - 0.85) / 0.15, 0, 1);
-    const vh = isM ? MH : Math.min(920, Math.max(640, (typeof window !== 'undefined' && window.innerHeight) || 900));
+    const vh = isM ? MH : Math.max(640, (typeof window !== 'undefined' && window.innerHeight) || 900);
     const side = Math.max(0, (VW - vh * 1.6656) / 2) * (1 - sideOpen);
     const flashIn = p < SW_A ? 0 : Math.max(0, 1 - (p - SW_A) / 0.006);
 
