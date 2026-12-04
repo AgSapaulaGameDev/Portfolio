@@ -479,7 +479,7 @@ window.GAMES = [
     "slug": "space-shooter",
     "title": "Space Shooter",
     "kind": "ARCADE · MONOGAME",
-    "role": "Solo Developer",
+    "role": "Solo Game Developer",
     "blurb": "Retro arcade shooter programmed from scratch.",
     "built": [
       "Collision detection",
@@ -492,7 +492,7 @@ window.GAMES = [
       "Arcade Shooter"
     ],
     "description": "Built entirely in Visual Studio Code, this project features a retro-styled spaceship battle experience where players dodge asteroids, defeat enemies, and collect power-ups to survive longer and achieve higher scores. The game’s design emphasizes smooth gameplay, responsive controls, and pixel-perfect visuals that capture the nostalgia of old-school arcade games.",
-    "contribution": "Solo Developer - Programmed all game mechanics from scratch in Visual Studio Code, created sprite animations, implemented collision detection systems, designed enemy AI patterns, and developed the scoring and power-up systems.",
+    "contribution": "Solo Game Developer - Programmed all game mechanics from scratch in Visual Studio Code, created sprite animations, implemented collision detection systems, designed enemy AI patterns, and developed the scoring and power-up systems.",
     "features": [
       "Fast-paced and challenging arcade gameplay",
       "Dynamic enemy patterns and increasing difficulty",
@@ -560,7 +560,7 @@ window.GAMES = [
     "slug": "card-matching",
     "title": "Card Matching",
     "kind": "PUZZLE · C#",
-    "role": "Solo Developer",
+    "role": "Solo Game Developer",
     "blurb": "Memory puzzle with scoring and sound feedback.",
     "built": [
       "Shuffle and match logic",

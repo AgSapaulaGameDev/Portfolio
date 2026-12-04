@@ -669,8 +669,8 @@ class Component extends DCLogic {
       { title: 'Pixel Z', kind: '2D PLATFORMER · UNITY', role: 'Lead Developer', blurb: 'Retro-inspired platformer with tight, modern movement.', built: ['Double jump and wall-jump controller', 'Collectible-driven progression', 'Pixel art assets'] },
       { title: 'Tusok Tusok', kind: 'ARCADE · MOBILE', role: 'Solo Game Developer', blurb: 'Fast-paced Filipino street-food catcher.', built: ['Touch drag catcher controls', 'Level, spawn and timer system', 'Lives and bomb hazard mechanic'] },
       { title: 'Lucid Dreams', kind: 'PHYSICS ACTION · UNITY', role: 'Game Designer', blurb: 'A surreal dream world where furniture fights back.', built: ['Dreamscape environments', 'Physics sandbox encounters', 'Surreal visual style'] },
-      { title: 'Space Shooter', kind: 'ARCADE · MONOGAME', role: 'Solo Developer', blurb: 'Retro arcade shooter written without an engine.', built: ['Collision detection', 'Enemy and boss patterns', 'Score and power-ups'] },
-      { title: 'Card Matching', kind: 'PUZZLE · C#', role: 'Solo Developer', blurb: 'Memory puzzle with scoring and sound feedback.', built: ['Shuffle and match logic', 'Scoring with penalties', 'Flip and win audio'] },
+      { title: 'Space Shooter', kind: 'ARCADE · MONOGAME', role: 'Solo Game Developer', blurb: 'Retro arcade shooter written without an engine.', built: ['Collision detection', 'Enemy and boss patterns', 'Score and power-ups'] },
+      { title: 'Card Matching', kind: 'PUZZLE · C#', role: 'Solo Game Developer', blurb: 'Memory puzzle with scoring and sound feedback.', built: ['Shuffle and match logic', 'Scoring with penalties', 'Flip and win audio'] },
       { title: 'Bonus Stage', bonus: true, kind: '★ SECRET AREA · 3D MODELS & ANIMATION', role: 'Maya · Blender · Substance Painter', blurb: 'My 3D art collection: 8 models and 3 animated scenes.', built: ['3D models: Door Console, Cooking Environment, Food Truck, Chef Character, Weapon, Sci-Fi Control Room, Sci-Fi Wall, Chess Piece', 'Animations: Helicopter Island Scene, Billiards Room, Set Drive Helicopter', 'Modeling, texturing, lighting and animation'] }
     ];
     const N = games.length;
